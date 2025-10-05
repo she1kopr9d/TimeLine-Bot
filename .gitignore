@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# Virtual environments
+venv/
+.env
+.venv/
+env/
+
+# Byte-compiled / optimized files
+*.log
+
+# VSCode / PyCharm
+.vscode/
+.idea/
+
+# Docker
+*.pid
+*.sock
+*.tar
+*.bak
+*.tmp
+
+# Cache / build
+build/
+dist/
+*.egg-info/
